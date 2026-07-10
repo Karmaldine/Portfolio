@@ -28,6 +28,7 @@
                 <li class="matrix-item" data-target="services">Expertise</li>
                 <li class="matrix-item" data-target="experience">Activity</li>
                 <li class="matrix-item" data-target="testimonials">Reviews</li>
+                <li class="matrix-item" data-target="media">Media Deck</li>
                 <li class="matrix-item" data-target="contact">Dialogue</li>
             </ul>
         </nav>
@@ -177,8 +178,59 @@
             </div>
         </section>
 
-        <section id="contact" class="matrix-view">
+        <!-- NEW SECTION: MULTIMEDIA DECK -->
+        <section id="media" class="matrix-view">
             <span class="view-num">// 09</span>
+            <h2>Media Deck</h2>
+            <p class="view-intro">Integrating core pipeline assets including localized structural frequencies and adaptive streaming network frames.</p>
+            
+            <div class="media-panel-layout" style="display: flex; flex-direction: column; gap: 2.5rem; width: 100%; max-width: 900px; margin-top: 1.5rem;">
+                
+                <!-- Native Audio Node -->
+                <div class="grid-box linear" style="padding: 1.5rem; border-radius: 4px;">
+                    <span class="view-num" style="font-size: 0.85rem; display: block; margin-bottom: 0.5rem;">// LOCAL_AUDIO_STREAM</span>
+                    <h3 style="margin-bottom: 1rem; font-size: 1.1rem; font-weight: 500;">kamal.mp3</h3>
+                    <audio controls style="width: 100%;">
+                        <source src="kamal.mp3" type="audio/mpeg">
+                        Your browser workspace does not support native audio rendering hooks.
+                    </audio>
+                </div>
+
+                <!-- Dual Layout Grid for Visual Fields -->
+                <div class="media-split-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; width: 100%;">
+                    
+                    <!-- Native Video Container -->
+                    <div class="grid-box linear" style="padding: 1.5rem; border-radius: 4px; display: flex; flex-direction: column;">
+                        <span class="view-num" style="font-size: 0.85rem; display: block; margin-bottom: 0.5rem;">// LOCAL_VIDEO_CONTAINER</span>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.1rem; font-weight: 500;">kamal.mp4</h3>
+                        <video controls style="width: 100%; border-radius: 2px; margin-top: auto; background-color: #000; box-shadow: 0 8px 32px rgba(0,0,0,0.4);">
+                            <source src="kamal.mp4" type="video/mp4">
+                            Your browser workspace does not support standard MP4 container blocks.
+                        </video>
+                    </div>
+
+                    <!-- YouTube Embed Frame -->
+                    <div class="grid-box linear" style="padding: 1.5rem; border-radius: 4px;">
+                        <span class="view-num" style="font-size: 0.85rem; display: block; margin-bottom: 0.5rem;">// EXTERNAL_CLOUD_FEED</span>
+                        <h3 style="margin-bottom: 1rem; font-size: 1.1rem; font-weight: 500;">YouTube Shorts Feed</h3>
+                        <div class="stream-fluid-wrapper" style="position: relative; padding-bottom: 177.77%; height: 0; overflow: hidden; border-radius: 2px; box-shadow: 0 8px 32px rgba(0,0,0,0.4);">
+                            <iframe 
+                                src="https://www.youtube.com/embed/k2YzP1nqfAc" 
+                                title="YouTube Media Stream" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                allowfullscreen
+                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: #000;"
+                            ></iframe>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="matrix-view">
+            <span class="view-num">// 10</span>
             <h2>Dialogue</h2>
             <div class="contact-card-plain">
                 <p class="contact-intro">Let's coordinate on projects, entry-level developer positions, or structural technical opportunities.</p>
